@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Python IDE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="ide-container">
+
+  <!-- Editor panel -->
+  <div id="editor-panel">
+    <div id="editor-toolbar">Python Editor</div>
+    <div id="editor-container"></div>
+  </div>
+
+  <!-- Splitter -->
+  <div id="splitter"></div>
+
+  <!-- Bottom Output panel -->
+  <div id="output-panel">
+    <div id="run-button-container">
+      <button id="runBtn">Run Code</button>
+    </div>
+    <pre id="output"></pre>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.41.0/min/vs/loader.js"></script>
+<script src="renderer.js"></script>
+</body>
+</html>
